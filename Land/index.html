@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sweet Delights</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container inner">
+        <div class="chip">
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M3 6h18M3 12h18M3 18h18"
+              stroke="#0f172a"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+          Menu
+        </div>
+        <div class="brand">Sweet Delights</div>
+        <nav>
+          <ul>
+            <li>🛒</li>
+            <li>👤</li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero clouds">
+      <div class="container">
+        <h1>Where Sweet Dreams<br />Become Delicious Reality</h1>
+        <p class="sub">
+          Search thousands of pastries, cakes, and confections crafted with
+          love.
+        </p>
+        <div class="donuts">
+          <div class="donut d-yellow">
+            <div class="hole"></div>
+            <div class="sprinkles"></div>
+          </div>
+          <div class="donut d-pink">
+            <div class="hole"></div>
+            <div class="sprinkles"></div>
+          </div>
+          <div class="donut d-blue">
+            <div class="hole"></div>
+            <div class="sprinkles"></div>
+          </div>
+          <div class="donut d-cream">
+            <div class="hole"></div>
+            <div class="sprinkles"></div>
+          </div>
+        </div>
+        <div class="searchbar">
+          <input placeholder="Let's find a perfect dessert for you…" />
+          <button class="btn">Search</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Explore Our Goodies</h2>
+        <div class="categories">
+          <div class="cat">
+            <div class="emoji">🎂</div>
+            <span>Cakes</span>
+          </div>
+          <div class="cat">
+            <div class="emoji">🍰</div>
+            <span>Pastries</span>
+          </div>
+          <div class="cat">
+            <div class="emoji">🍞</div>
+            <span>Breads</span>
+          </div>
+          <div class="cat">
+            <div class="emoji">🧁</div>
+            <span>Cupcakes</span>
+          </div>
+          <div class="cat">
+            <div class="emoji">🍩</div>
+            <span>Donuts</span>
+          </div>
+          <div class="cat">
+            <div class="emoji">🍬</div>
+            <span>Macarons</span>
+          </div>
+          <div class="cat">
+            <div class="emoji">🥐</div>
+            <span>Croissants</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section star">
+      <div class="container wrap">
+        <div>
+          <h2 style="color: #fff">Our Star Treat</h2>
+          <div class="blurb">
+            <strong>Blueberry Bliss Cake</strong>
+            <p>
+              Experience pure delight with our Blueberry Bliss Cake. It's made
+              with love, featuring juicy blueberries on a soft vanilla cake.
+              This cake is perfect for sharing or savoring alone.
+            </p>
+            <p class="price">$25.00 (8-inch round)</p>
+          </div>
+        </div>
+        <div class="cake">
+          <img
+            class="plate"
+            alt="Blueberry cake"
+            src="assets/blueberry-cake.avif"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Our Featured Products</h2>
+      <div class="carousel">
+        <button class="arrow left" aria-label="Previous">&#10094;</button>
+        <div class="carousel-track" id="track">
+          <article class="product">
+            <div class="inner">
+              <div
+                class="image"
+                style="background-image: url('assets/blueberry-cake2.avif')"
+              ></div>
+              <h4>Blueberry Bliss Cake</h4>
+              <p>With vanilla bliss</p>
+              <div class="price">$25.00</div>
+            </div>
+          </article>
+          <article class="product">
+            <div class="inner">
+              <div
+                class="image"
+                style="background-image: url('assets/brownie.avif')"
+              ></div>
+              <h4>Chocolate Brownie</h4>
+              <p>With crisp cookie bits</p>
+              <div class="price">$3.00</div>
+            </div>
+          </article>
+          <article class="product">
+            <div class="inner">
+              <div
+                class="image"
+                style="background-image: url('assets/waffels.avif')"
+              ></div>
+              <h4>Honey Bliss Waffles</h4>
+              <p>With pure honey</p>
+              <div class="price">$5.50</div>
+            </div>
+          </article>
+          <article class="product">
+            <div class="inner">
+              <div
+                class="image"
+                style="background-image: url('assets/donut.avif')"
+              ></div>
+              <h4>Orchard Delight Donut</h4>
+              <p>With dry fruit toppings</p>
+              <div class="price">$2.75</div>
+            </div>
+          </article>
+          <article class="product">
+            <div class="inner">
+              <div
+                class="image"
+                style="background-image: url('assets/macron.jpg')"
+              ></div>
+              <h4>Macaron Sampler</h4>
+              <p>Box of twelve</p>
+              <div class="price">$12.00</div>
+            </div>
+          </article>
+        </div>
+        <button class="arrow right" aria-label="Next">&#10095;</button>
+      </div>
+    </section>
+
+    <section class="section reviews">
+      <div class="container grid">
+        <img src="assets/sweets3.avif" alt="Happy customer" />
+        <div class="review-list">
+          <h2>Sweet Reviews</h2>
+          <div class="review active" data-index="0">
+            <div class="item">
+              <strong>Emma Davis</strong><br /><small
+                >I can't get enough of Sweet Delights! Their pastries are a
+                delightful symphony of flavors. The welcoming atmosphere makes
+                every visit a pleasure.</small
+              >
+            </div>
+            <div class="item">
+              <strong>Michael Lee</strong><br /><small
+                >Sweet Delights' classic Chocolate Chip Cookies are dangerously
+                good! They strike the perfect balance between chewy and crispy—I
+                can't get enough.</small
+              >
+            </div>
+          </div>
+          <div class="review" data-index="1">
+            <div class="item">
+              <strong>Sarah Johnson</strong><br /><small
+                >The Honey Bliss Waffles are a morning dream! Crispy, golden
+                perfection with a drizzle of honey that's simply
+                heavenly.</small
+              >
+            </div>
+            <div class="item">
+              <strong>Alex Martinez</strong><br /><small
+                >The Orchard Delight Donut from Sweet Delights is a burst of
+                summer in every bite. The dough is light, and the fruit filling
+                is fresh and flavorful.</small
+              >
+            </div>
+          </div>
+          <div class="pager" id="pager"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section articles">
+      <div class="container">
+        <h2>Our New Articles</h2>
+        <div class="grid">
+          <article class="post card">
+            <div
+              class="thumb"
+              style="
+                background-image: url('assets/crossiants2.avif');
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-position: center;
+              "
+            ></div>
+            <h4>The Art of Perfect Croissants</h4>
+            <button class="btn">Learn More</button>
+          </article>
+          <article class="post card">
+            <div
+              class="thumb"
+              style="
+                background-image: url('assets/delights.avif');
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-position: center;
+              "
+            ></div>
+            <h4>Fruit-Infused Delights</h4>
+            <button class="btn">Learn More</button>
+          </article>
+          <article class="post card">
+            <div
+              class="thumb"
+              style="
+                background-image: url('assets/prsentation.avif');
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-position: center;
+              "
+            ></div>
+            <h4>The Power of Presentation</h4>
+            <button class="btn">Learn More</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <svg
+        class="footer-top-curve"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 1440 150"
+        preserveAspectRatio="none"
+      >
+        <path
+          fill="#fff"
+          d="M0,100 
+         C240,200 480,0 720,100
+         C960,200 1200,0 1440,100
+         L1440,0 L0,0 Z"
+        ></path>
+      </svg>
+
+      <div class="footer-main">
+        <div class="footer-brand">Sweet Delights</div>
+        <div class="footer-contact">
+          <span>📞 (555) 123-4567</span>
+          <span>✉️ info@sweetdelights.com</span>
+          <span>📍 123 Main Street, Cityville, USA</span>
+          <span>🌐 sweetdelights.com</span>
+        </div>
+
+        <div class="footer-subscribe">
+          <div class="subscribe-title">Subscribe for our treats</div>
+          <form class="subscribe">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit" class="btn">Subscribe</button>
+          </form>
+        </div>
+
+        <div class="footer-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d435954.36188680143!2d72.68695155522576!3d31.38950128881082!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39225cb554ba6e9d%3A0xb5ce63a0243ae08b!2sFaisalabad%20City%2C%20Pakistan!5e0!3m2!1sen!2s!4v1752559137020!5m2!1sen!2s"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          >
+          </iframe>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        © <span id="year"></span> Sweet Delights • Designed with love
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

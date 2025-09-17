@@ -1,0 +1,495 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    background: #f9fafb;
+    color: #141a34;
+}
+
+header {
+    background: #4caf50;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    position: relative;
+}
+
+nav a {
+    margin: 0 12px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffeb3b;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.content-wrapper {
+    width: 100%;
+    max-width: 1000px;
+    margin: 30px auto 0;
+}
+
+.content-wrapper h2 {
+    text-align: left;
+    margin: 25px 0 15px;
+    color: #141a34;
+    font-size: 22px;
+    font-weight: 600;
+    border-left: 4px solid #4caf50;
+    padding-left: 10px;
+}
+
+.swiper {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.swiper-slide img {
+    width: 100%;
+    display: block;
+}
+
+.swiper .swiper-button-prev,.swiper .swiper-button-next {
+    color: #fff;
+}
+
+.swiper .swiper-pagination-bullet-active {
+    background: #4caf50;
+}
+
+.useful-links {
+    position: absolute;
+    top: 5%;
+    right: 5%;
+}
+
+.useful-links a {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #4caf50;
+    color: #fff;
+    text-decoration: none;
+    margin-bottom: 8px;
+    border-radius: 25px;
+    font-size: 14px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.useful-links a:hover {
+    background: #43a047;
+    transform: translateY(-2px);
+}
+
+.content-wrapper form {
+    width: 100%;
+    max-width: 1000px;
+    padding: 50px 30px 30px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    position: relative;
+    margin-top: 25px;
+}
+
+.fa-paper-plane {
+    position: absolute;
+    top: -35px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #4caf50;
+    font-size: 22px;
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    color: #fff;
+}
+
+.input-group {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin: 15px 0;
+    position: relative;
+}
+
+.input-group label {
+    flex-basis: 28%;
+    font-weight: 500;
+    color: #333;
+}
+
+.input-group input,.input-group textarea {
+    flex-basis: 68%;
+    background: transparent;
+    border: 0;
+    outline: 0;
+    padding: 10px 0;
+    border-bottom: 2px solid #ccc;
+    color: #333;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.input-group input:focus,.input-group textarea:focus {
+    border-bottom: 2px solid #4caf50;
+}
+
+::placeholder {
+    font-size: 14px;
+    color: #999;
+}
+
+.input-group span {
+    position: absolute;
+    bottom: 12px;
+    right: 17px;
+    font-size: 14px;
+    color: red;
+}
+
+#submit-error {
+    color: red;
+    margin-left: 15px;
+}
+
+.input-group span i {
+    color: seagreen;
+}
+
+form .btn-container .btn {
+    padding: 12px 50px;
+    background: #4caf50;
+    color: #fff;
+    border: 0;
+    outline: none;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 30px;
+    margin-top: 20px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+form .btn-container .btn:hover {
+    background: #43a047;
+    transform: translateY(-2px);
+}
+
+.popup {
+    width: 380px;
+    background: #fff;
+    border-radius: 10px;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.1);
+    text-align: center;
+    padding: 0 30px 30px;
+    color: #333;
+    visibility: hidden;
+    transition: transform 0.4s, top 0.4s;
+    z-index: 10;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.open-popup {
+    visibility: visible;
+    top: 45%;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.popup img {
+    width: 90px;
+    margin-top: -50px;
+    border-radius: 50%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.popup h2 {
+    font-size: 28px;
+    font-weight: 600;
+    margin: 25px 0 10px;
+    color: #4caf50;
+}
+
+.popup p {
+    color: #333;
+}
+
+.popup button {
+    width: 100%;
+    margin-top: 35px;
+    padding: 10px 0;
+    background: #4caf50;
+    color: #fff;
+    border: 0;
+    outline: none;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.popup button:hover {
+    background: #43a047;
+}
+
+.hamburger {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    color: white;
+}
+
+.offcanvas {
+    position: fixed;
+    top: 0;
+    right: -300px;
+    width: 300px;
+    height: 100%;
+    background: #4caf50;
+    color: white;
+    transition: right 0.3s ease, left 0.3s ease;
+    z-index: 999;
+    padding: 20px;
+}
+
+.offcanvas.open {
+    right: 0;
+}
+
+.offcanvas-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.offcanvas-header h2 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.offcanvas-links {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.offcanvas-links a {
+    color: white;
+    text-decoration: none;
+    margin: 12px 0;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+.offcanvas-links a:hover {
+    color: #ffeb3b;
+}
+
+.close-btn {
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 998;
+}
+      
+.overlay.show {
+    visibility: visible;
+    opacity: 1;
+}
+ 
+@media (max-width: 768px) {
+    .desktop-nav {
+        display: none;
+    }
+    .hamburger {
+        display: block;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .swiper {
+        max-width: 100%;
+        border-radius: 6px;
+    }
+
+    .content-wrapper {
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    .content-wrapper h2 {
+        font-size: 18px;
+        margin: 15px 0 8px;
+    }
+
+    .content-wrapper form {
+        padding: 30px 20px 20px;
+    }
+
+    .fa-paper-plane {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+        top: -30px;
+    }
+
+    .input-group {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .input-group label {
+        flex-basis: 100%;
+        margin-bottom: 5px;
+        font-size: 14px;
+    }
+
+    .input-group input,
+    .input-group textarea {
+        flex-basis: 100%;
+        width: 100%;
+        font-size: 14px;
+    }
+
+    form .btn-container .btn {
+        width: 100%;
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    .popup {
+        width: 90%;
+    }
+
+    .useful-links {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 18px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .content-wrapper h2 {
+        font-size: 16px;
+    }
+
+    form .btn-container .btn {
+        font-size: 15px;
+    }
+
+    .useful-links {
+        display: none;
+    }
+
+    .offcanvas {
+        right: auto;
+        left: -80%;
+        width: 80%;
+    }
+        
+    .offcanvas.open {
+        left: 0;
+    }
+}
+
+@media (max-width: 768px) and (min-width: 481px) {
+    
+    .offcanvas {
+        width: 300px;
+        right: -300px;
+        left: auto;
+    }
+        
+    .offcanvas.open {
+        right: 0;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1199px) {
+    header h1 {
+        font-size: 22px;
+    }
+
+    nav a {
+        font-size: 14px;
+        margin: 0 8px;
+    }
+
+    .useful-links {
+        top: 3%;
+        right: 2%;
+    }
+}
+
+@media (min-width: 1200px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        font-size: 18px;
+        margin: 0 18px;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+}

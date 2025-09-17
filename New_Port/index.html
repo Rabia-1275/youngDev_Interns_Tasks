@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rabia — Front-end Developer</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <div class="brand">Rabia Naseer</div>
+        <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+        <nav>
+          <ul>
+            <li>
+              <a href="#about">
+                <i class="fa-solid fa-user"></i>
+                <span>About me</span>
+              </a>
+            </li>
+            <li>
+              <a href="#skills">
+                <i class="fa-solid fa-code"></i>
+                <span>My skills</span>
+              </a>
+            </li>
+            <li>
+              <a href="#portfolio">
+                <i class="fa-solid fa-briefcase"></i>
+                <span>Portfolio</span>
+              </a>
+            </li>
+            <li>
+              <a href="#contacts">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Contacts</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="inner container">
+          <div class="eyebrow">Hi there!</div>
+          <h1>
+            My name is Rabia and<br />
+            I'm a <span class="accent">front-end developer</span>
+          </h1>
+          <div class="cta">
+            <a class="btn" href="assets/Rabia-Naseer.pdf" download>
+              Download the CV
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about alt">
+        <div class="container">
+          <h2 class="section-title">About me</h2>
+          <div class="divider">
+            <span class="dot"></span><span class="dot"></span
+            ><span class="arrow"></span><span class="dot"></span
+            ><span class="dot"></span>
+          </div>
+          <div class="about-content">
+            <img src="assets/profilepic.jpg" alt="Rabia" />
+            <p>
+              I craft accessible, performant interfaces with a focus on elegant
+              UX and maintainable code.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="container center">
+          <h2 class="section-title">My skills</h2>
+          <div class="divider">
+            <span class="dot"></span><span class="dot"></span
+            ><span class="arrow"></span><span class="dot"></span
+            ><span class="dot"></span>
+          </div>
+          <div class="skills-wrap">
+            <div class="chip"><i class="fa-brands fa-html5"></i> HTML</div>
+            <div class="chip"><i class="fa-brands fa-css3-alt"></i> CSS</div>
+            <div class="chip">
+              <i class="fa-brands fa-bootstrap"></i> Bootstrap
+            </div>
+            <div class="chip"><i class="fa-brands fa-js"></i> JS</div>
+            <div class="chip"><i class="fa-brands fa-react"></i> React</div>
+            <div class="chip"><i class="fa-brands fa-git-alt"></i> Git</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="alt">
+        <div class="container">
+          <h2 class="section-title center">Portfolio</h2>
+          <div class="divider">
+            <span class="dot"></span><span class="dot"></span
+            ><span class="arrow"></span><span class="dot"></span
+            ><span class="dot"></span>
+          </div>
+          <div class="portfolio-slider">
+            <div class="slides">
+              <div class="portfolio-card">
+                <a
+                  href="https://github.com/Rabia-1275/Music_Player.git"
+                  target="_blank"
+                >
+                  <img src="assets/Project-1.png" alt="Music_Player" />
+                </a>
+                <h3>Music_Player Website</h3>
+                <p>A Music_Player website built with HTML, CSS, and JS.</p>
+              </div>
+              <div class="portfolio-card">
+                <a
+                  href="https://github.com/Rabia-1275/Hangman_Game.git"
+                  target="_blank"
+                >
+                  <img src="assets/Project-2.png" alt="HangMan Game" />
+                </a>
+                <h3>Hangman_Game</h3>
+                <p>A responsive e-commerce frontend built using JS and CSS.</p>
+              </div>
+              <div class="portfolio-card">
+                <a
+                  href="https://github.com/Rabia-1275/Todo-App.git"
+                  target="_blank"
+                >
+                  <img src="assets/Project-3.png" alt="To Do App" />
+                </a>
+                <h3>Task Manager</h3>
+                <p>
+                  A simple task management tool with clean UI and smooth UX.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="portfolio-dots">
+            <span data-index="0" class="active"></span>
+            <span data-index="1"></span>
+            <span data-index="2"></span>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacts">
+        <div class="container center">
+          <h2 class="section-title">Contacts</h2>
+          <div class="divider">
+            <span class="dot"></span><span class="dot"></span
+            ><span class="arrow"></span><span class="dot"></span
+            ><span class="dot"></span>
+          </div>
+          <div class="contacts-grid">
+            <div class="contact-card">
+              <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <div class="muted">E-mail</div>
+                <a href="mailto:rabianaseer1245@gmail.com"
+                  >rabianaseer1245@gmail.com</a
+                >
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <div class="muted">Telephone</div>
+                <a href="tel:+92 3438189486">+92 3438189486</a>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="icon"><i class="fa-solid fa-share-nodes"></i></div>
+              <div>
+                <div class="muted">Social</div>
+                <a href="https://www.linkedin.com/in/rabia-naseer-33421a307?"
+                  ><i class="fa-brands fa-linkedin"></i
+                ></a>
+                <a href="https://github.com/Rabia-1275"
+                  ><i class="fa-brands fa-github"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        Copyright © 2025
+        <span style="font-weight: 600; color: #706b68">Rabia</span>
+      </div>
+      <a href="#top" class="to-top" aria-label="Back to top"
+        ><i class="fa-solid fa-arrow-up"></i
+      ></a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

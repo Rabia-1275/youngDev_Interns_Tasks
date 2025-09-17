@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Static Webpage Project</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Welcome to My Webpage</h1>
+      <nav class="desktop-nav">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </nav>
+
+      <div class="hamburger" id="hamburger">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </header>
+
+    <div class="offcanvas" id="offcanvas">
+      <div class="offcanvas-header">
+        <h2>Menu</h2>
+        <span class="close-btn" id="close-btn">&times;</span>
+      </div>
+      <div class="offcanvas-links">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <div class="container">
+      <div class="content-wrapper">
+        <h2>Image Slider</h2>
+        <div class="swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="maserati-mc20.jpg" alt="Maserati" />
+            </div>
+            <div class="swiper-slide"><img src="nio-et5.jpg" alt="Nio" /></div>
+            <div class="swiper-slide">
+              <img src="audi-rs-e-tron-gt.jpg" alt="Audi" />
+            </div>
+            <div class="swiper-slide">
+              <img src="aston-martin.jpg" alt="Aston Martin" />
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
+      </div>
+
+      <div class="content-wrapper">
+        <h2>Contact Form</h2>
+        <form id="myForm">
+          <i class="fa-solid fa-paper-plane"></i>
+
+          <div class="input-group">
+            <label>Full Name</label>
+            <input
+              type="text"
+              placeholder="Enter your name"
+              id="contact-name"
+              onkeyup="validateName()"
+            />
+            <span id="name-error"></span>
+          </div>
+
+          <div class="input-group">
+            <label>Phone No.</label>
+            <input
+              type="tel"
+              placeholder="1234567890"
+              id="contact-phone"
+              onkeyup="validatePhone()"
+            />
+            <span id="phone-error"></span>
+          </div>
+
+          <div class="input-group">
+            <label>Email Id</label>
+            <input
+              type="email"
+              placeholder="Enter Email"
+              id="contact-email"
+              onkeyup="validateEmail()"
+            />
+            <span id="email-error"></span>
+          </div>
+
+          <div class="input-group">
+            <label>Your Message</label>
+            <textarea rows="5" placeholder="Enter your message"></textarea>
+          </div>
+
+          <div class="btn-container">
+            <button type="submit" class="btn">Submit</button>
+            <span id="submit-error"></span>
+
+            <div class="popup" id="popup">
+              <img src="checkmark.jpg" alt="Checkmark" />
+              <h2>Thank You!</h2>
+              <p>Your details have been successfully submitted. Thanks!</p>
+              <button type="button" onclick="closePopup()">OK</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="useful-links">
+      <a href="https://youtu.be/fz8bwvn9">Watch Video</a>
+      <a href="https://www.youtube.com/c/EasyTutorials">Visit Channel</a>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
